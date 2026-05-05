@@ -1,0 +1,23 @@
+{
+  "name": "playwright-multi-module",
+  "version": "1.0.0",
+  "description": "Multi-module Playwright framework in TypeScript",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:admin": "playwright test --project=admin",
+    "test:customer": "playwright test --project=customer",
+    "test:shared": "playwright test --project=shared",
+    "test:pim": "playwright test --project=pim",
+    "test:leave": "playwright test --project=leave",
+    "test:time": "playwright test --project=time",
+    "test:recruitment": "playwright test --project=recruitment",
+    "test:myinfo": "playwright test --project=myinfo"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.43.1",
+    "@types/node": "^20.12.7",
+    "dotenv": "^16.4.5",
+    "typescript": "^5.4.5"
+  }
+}
